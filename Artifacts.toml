@@ -1,0 +1,9 @@
+[[EngineeringSketchPad]]
+arch = "x86_64"
+git-tree-sha1 = "5353b4902d7229e3a5ebb744713d3be69e52287f"
+libc = "glibc"
+os = "linux"
+
+    [[EngineeringSketchPad.download]]
+    sha256 = "18c58ae351df286eeb07d8b611636f38785707be6861aaf4b659e203e2a21f52"
+    url = "https://github.com/cmhamel/EngineeringSketchPad_jll.jl/releases/download/EngineeringSketchPad-v1.23.0+0/EngineeringSketchPad.v1.23.0.x86_64-linux-gnu.tar.gz"
